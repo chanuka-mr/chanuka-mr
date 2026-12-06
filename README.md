@@ -52,8 +52,8 @@
 <tr>
 <td width="58%" valign="top">
 <picture>
-  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=chanuka-mr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F167077775%3Fu%3D5f76f56668abb8aa2a07fbca57accb604110ee94%26v%3D4&repos=chanuka-mr%2FUpdatePilot%2Cchanuka-mr%2FNumera-Pro%2Cchanuka-mr%2FSprint-Board%2Cchanuka-mr%2Fcash-flow&v=recruiter-projects-1&mode=light" />
-  <img src="https://www.gitskins.com/api/section/projects?username=chanuka-mr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F167077775%3Fu%3D5f76f56668abb8aa2a07fbca57accb604110ee94%26v%3D4&repos=chanuka-mr%2FUpdatePilot%2Cchanuka-mr%2FNumera-Pro%2Cchanuka-mr%2FSprint-Board%2Cchanuka-mr%2Fcash-flow&v=recruiter-projects-1&mode=dark" width="100%" alt="Chanuka Madhushan selected projects" />
+  <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/projects?username=chanuka-mr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F167077775%3Fu%3D5f76f56668abb8aa2a07fbca57accb604110ee94%26v%3D4&repos=chanuka-mr%2FUpdatePilot%2Cchanuka-mr%2Fresq1%2Cchanuka-mr%2FSprint-Board%2Cchanuka-mr%2Fcash-flow&v=recruiter-projects-1&mode=light" />
+  <img src="https://www.gitskins.com/api/section/projects?username=chanuka-mr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F167077775%3Fu%3D5f76f56668abb8aa2a07fbca57accb604110ee94%26v%3D4&repos=chanuka-mr%2FUpdatePilot%2Cchanuka-mr%2Fresq1%2Cchanuka-mr%2FSprint-Board%2Cchanuka-mr%2Fcash-flow&v=recruiter-projects-1&mode=dark" width="100%" alt="Chanuka Madhushan selected projects" />
 </picture>
 </td>
 <td width="42%" valign="top">
@@ -67,7 +67,7 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/chanuka-mr/Numera-Pro">Numera-Pro</a></h3><p>Modern keyboard-friendly calculator with persistent history.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/chanuka-mr/resq1">resq1</a></h3><p>Emergency response and safety platform.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
 <td width="33%" valign="top"><h3><a href="https://github.com/chanuka-mr/Sprint-Board">Sprint-Board</a></h3><p>Role-based Kanban task management application.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
 <td width="33%" valign="top"><h3><a href="https://github.com/chanuka-mr/cash-flow">cash-flow</a></h3><p>Personal Finance Tracking Web Application using Spring Boot</p><p><sub>Java · ⭐ 0</sub></p></td>
 </tr>
