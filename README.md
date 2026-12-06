@@ -28,8 +28,6 @@
 </tr>
 </table>
 
-<p><sub>Hello there! I'm Chanuka,an undergraduate student studying at SLIIT University of Sri Lanka.passionate about software development.</sub></p>
-
 <h2>Proof at a glance</h2>
 
 <table width="100%">
@@ -42,7 +40,7 @@
 </table>
 
 <p align="center">
-<a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=chanuka-mr"><picture>
+<picture>
   <source media="(prefers-color-scheme: light)" srcset="https://www.gitskins.com/api/section/stats?username=chanuka-mr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F167077775%3Fu%3D5f76f56668abb8aa2a07fbca57accb604110ee94%26v%3D4&v=recruiter-stats-1&mode=light" />
   <img src="https://www.gitskins.com/api/section/stats?username=chanuka-mr&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F167077775%3Fu%3D5f76f56668abb8aa2a07fbca57accb604110ee94%26v%3D4&v=recruiter-stats-1&mode=dark" width="100%" alt="Chanuka Madhushan GitHub proof metrics" />
 </picture></a>
