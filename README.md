@@ -58,7 +58,7 @@
 </td>
 <td width="42%" valign="top">
 <h3><a href="https://github.com/chanuka-mr/UpdatePilot">UpdatePilot</a></h3>
-<p>A selected public project.</p>
+<p>Local Windows update manager with controlled, verified installs.</p>
 <p><sub>TypeScript · ⭐ 0 · 🍴 0</sub></p>
 <p><a href="https://github.com/chanuka-mr/UpdatePilot">Read the repository →</a></p>
 </td>
@@ -67,8 +67,8 @@
 
 <table width="100%">
 <tr>
-<td width="33%" valign="top"><h3><a href="https://github.com/chanuka-mr/Numera-Pro">Numera-Pro</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
-<td width="33%" valign="top"><h3><a href="https://github.com/chanuka-mr/Sprint-Board">Sprint-Board</a></h3><p>A selected public project.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/chanuka-mr/Numera-Pro">Numera-Pro</a></h3><p>Modern keyboard-friendly calculator with persistent history.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
+<td width="33%" valign="top"><h3><a href="https://github.com/chanuka-mr/Sprint-Board">Sprint-Board</a></h3><p>Role-based Kanban task management application.</p><p><sub>TypeScript · ⭐ 0</sub></p></td>
 <td width="33%" valign="top"><h3><a href="https://github.com/chanuka-mr/cash-flow">cash-flow</a></h3><p>Personal Finance Tracking Web Application using Spring Boot</p><p><sub>Java · ⭐ 0</sub></p></td>
 </tr>
 </table>
